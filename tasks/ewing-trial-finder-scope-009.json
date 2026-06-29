@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-scope-009",
+  "title": "Clinician-reviewed scope filter + precision/recall gold set",
+  "project": "ewing-trial-finder",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "This turns the drafted scope filter (ewing-trial-finder-scope-006) into the clinician-signed filter that actually bounds what families see, with a measurable quality gold set. Because the filter governs which trials patient-facing surfaces show, it is HIGH risk-tier and requires oncologist sign-off; recall gaps must be documented and surfaced, never hidden. It makes no eligibility, ranking, or prognosis claim.",
+  "objective": "Produce the clinician-signed scope filter (condition-term list + age bands) applied to ingestion, plus a clinician-curated precision/recall gold set that measures scope quality with documented, surfaced recall gaps.",
+  "acceptanceCriteria": [
+    "A credentialed oncologist signs off the condition-term list + age bands; the filter is applied to ingestion",
+    "A precision/recall gold set (clinician-curated) measures scope quality; precision is high (no out-of-scope trials) and recall gaps are documented and surfaced, not hidden",
+    "Makes no eligibility determination, ranking, or prognosis claim; dataset is labeled informational-not-medical-advice",
+    "Reviewed and signed off by the oncologist + maintainer (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-scope-006.json"
+  ],
+  "output": "A clinician-signed scope-filter dataset (condition terms + age bands) applied to ingestion, with a precision/recall gold set and documented recall gaps.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

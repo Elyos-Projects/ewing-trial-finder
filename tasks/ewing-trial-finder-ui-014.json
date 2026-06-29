@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-ui-014",
+  "title": "Accessible no-account finder (search/filter by condition/age/location/status; WCAG 2.2 AA; persistent informational banner + care-team routing)",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "accessibility", "software"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The finder UI is what families actually touch, so it is HIGH risk-tier: it must be accessible, account-free, paywall-free, and collect no patient data, while keeping the persistent informational-not-medical-advice banner and care-team routing throughout. It searches/filters only the reviewed dataset; any free-text query surface must route through the fail-closed intent classifier with dual-reviewed refusal/redirect copy. Requires oncologist + advocate + maintainer review.",
+  "objective": "Build the accessible no-account finder that searches/filters the reviewed dataset by condition, age band, location/region, and recruiting status, meets WCAG 2.2 AA, keeps a persistent informational banner and care-team + official-trial-contact routing, and gates any free-text surface behind the fail-closed intent classifier.",
+  "acceptanceCriteria": [
+    "Search/filter by condition, age band, location/region, and recruiting status over the reviewed dataset; no account, no paywall, no patient-data intake; client-side search where possible",
+    "Core flows meet WCAG 2.2 AA; a persistent 'informational, not medical advice - discuss with your care team' banner is present; care-team + official-trial-contact routing throughout; honest / no-false-hope visual tone",
+    "If a free-text query surface exists, it routes through the fail-closed intent classifier with the dual-reviewed refusal/redirect copy; otherwise browse/filter-only (decision per Open questions)",
+    "Reviewed and signed off by the oncologist + advocate + maintainer (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-freshness-008.json",
+    "tasks/ewing-trial-finder-content-012.json"
+  ],
+  "output": "A PR adding the accessible, no-account finder UI (filter over the reviewed dataset, WCAG 2.2 AA, persistent informational banner + care-team routing, classifier-gated free-text if any).",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

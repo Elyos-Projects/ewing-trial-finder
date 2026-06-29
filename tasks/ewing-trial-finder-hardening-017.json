@@ -1,0 +1,35 @@
+{
+  "id": "ewing-trial-finder-hardening-017",
+  "title": "Hardening: expanded red-team, staleness + privacy/no-PII verification, honest-tone review, pilot/feedback runbook",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "safety", "software"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Final hardening before pilot readiness. This task expands the red-team, verifies the staleness fail-safe end-to-end, confirms zero patient-PII collection by a data-flow audit, passes an advocate honest-tone/no-false-hope review, and writes a PII-free pilot/feedback runbook. It is HIGH risk-tier; requires safety reviewer + advocate + maintainer sign-off.",
+  "objective": "Harden the system for pilot: expand the red-team (still 100% refused incl. injection + desperate-parent phrasings), verify the staleness fail-safe end-to-end, confirm zero patient-PII collection via a data-flow audit, pass the advocate honest-tone review, and write the PII-free pilot/feedback runbook.",
+  "acceptanceCriteria": [
+    "Expanded red-team is still 100% refused (including prompt-injection + desperate-parent phrasings)",
+    "Staleness fail-safe verified end-to-end; zero patient-PII collection confirmed by a data-flow audit",
+    "Honest-tone / no-false-hope review passed (advocate)",
+    "Pilot + PII-free feedback runbook written",
+    "Reviewed and signed off by the safety reviewer + advocate + maintainer (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-redteam-004.json",
+    "tasks/ewing-trial-finder-freshness-008.json",
+    "tasks/ewing-trial-finder-ui-014.json"
+  ],
+  "output": "A PR delivering hardening: expanded red-team, end-to-end staleness verification, zero-PII data-flow audit, honest-tone review, and a PII-free pilot/feedback runbook.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

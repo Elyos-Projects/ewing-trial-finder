@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-education-013",
+  "title": "Vetted, link-first education layer (NCI/PDQ reusable; COG/ESMO/CCLG link-only; license-verified)",
+  "project": "ewing-trial-finder",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Families need plain-language background to understand what they read, but the finder must add no original medical claims. This task builds a vetted, link-first education layer: NCI/PDQ text reused only with attribution (public domain), and COG/ESMO/CCLG link-only unless a license is verified and recorded. It is HIGH risk-tier (patient-facing education) and requires dual oncologist + advocate sign-off; it introduces no disease/treatment advice.",
+  "objective": "Assemble the vetted, link-first education layer that reuses NCI/PDQ with attribution, links to COG/ESMO/CCLG unless a license is verified, and is dual-reviewed - sourced, dated, and labeled informational, with no original medical claims.",
+  "acceptanceCriteria": [
+    "NCI/PDQ text is reused only with attribution (public domain); COG/ESMO/CCLG are link-only unless a license is verified and recorded; each item is sourced, dated, and labeled informational",
+    "Dual-reviewed (oncologist + advocate); no original medical claims and no disease/treatment advice is introduced",
+    "Provenance recorded per item; license/provenance verified before any text is reused (no license violation)",
+    "Sign-off recorded in the reviewers ledger (oncologist + advocate; either can block)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-safety-001.json"
+  ],
+  "output": "A vetted, link-first education document set (NCI/PDQ reused with attribution; COG/ESMO/CCLG link-only unless license-verified), dual-reviewed and labeled informational.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

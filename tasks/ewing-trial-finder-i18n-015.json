@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-i18n-015",
+  "title": "Low-literacy + multilingual-ready content structure (per-language review hooks)",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "i18n", "software"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Equity requires the finder be usable by low-literacy readers and ready for translation, without lowering the safety bar. This task makes the content structure low-literacy friendly and multilingual-ready with a per-language HIGH-tier review hook (translated patient content is itself HIGH-tier). The structural/infrastructure work here is medium risk-tier; the actual translated content (ewing-trial-finder-i18n-021) remains HIGH-tier per-language.",
+  "objective": "Make the content structure low-literacy friendly (advocate-confirmed grade-8 readability target) and multilingual-ready, with a per-language HIGH-tier review hook so any translated patient content is gated through its own dual review.",
+  "acceptanceCriteria": [
+    "Content targets <= grade 8 readability (advocate-confirmed)",
+    "Structure supports translation with a per-language HIGH-tier review hook (translated patient content is itself HIGH-tier and cannot ship un-reviewed)",
+    "No medical advice, eligibility, ranking, or prognosis is introduced by the structure; informational-not-advice labeling carries through to all locales",
+    "Reviewed and signed off by the advocate + maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-ui-014.json"
+  ],
+  "output": "A PR making content low-literacy friendly and multilingual-ready with per-language HIGH-tier review hooks.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

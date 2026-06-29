@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-scope-006",
+  "title": "Draft scope filter (condition terms + age bands + study-type rules) for clinician review",
+  "project": "ewing-trial-finder",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Which trials the finder shows families is itself a safety-relevant decision: an over-broad or wrong scope could surface irrelevant or misleading trials. This task drafts the scope filter (condition terms + age bands + study-type rules) FOR clinician review; it does not determine eligibility, rank, or advise. It is HIGH risk-tier because its output bounds what families read, and it must be reviewed by a credentialed pediatric/sarcoma oncologist (it becomes the reviewed filter in ewing-trial-finder-scope-009).",
+  "objective": "Draft the proposed condition-term set ('Ewing core' plus which adjacent pediatric/AYA sarcomas) and age bands with documented rationale for clinician review, flagging ambiguous inclusions/exclusions for the oncologist to decide and documenting expected recall gaps.",
+  "acceptanceCriteria": [
+    "Proposes the condition-term set ('Ewing core' + which adjacent pediatric/AYA sarcomas) and age bands, with rationale, explicitly FOR clinician review (becomes the reviewed filter in M1)",
+    "Flags ambiguous inclusions/exclusions for the oncologist to decide; documents expected recall gaps rather than hiding them",
+    "Makes no eligibility determination, ranking, or treatment/prognosis claim; output is a review draft only, labeled informational-not-medical-advice",
+    "Routed to a credentialed pediatric/sarcoma oncologist + maintainer for review (sign-off recorded when secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-ingest-005.json",
+    "https://clinicaltrials.gov/data-api/api"
+  ],
+  "output": "A scope-filter draft document (condition terms + age bands + study-type rules, with rationale, ambiguous-case flags, and expected recall gaps) prepared for oncologist review.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

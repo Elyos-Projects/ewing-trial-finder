@@ -1,0 +1,31 @@
+{
+  "id": "ewing-trial-finder-provenance-007",
+  "title": "Provenance + citation-coverage enforcement (\"no source, no claim\")",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "software"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Every plain-language assertion the finder shows families must be traceable to a source field on its source record (NCT) - 'no source, no claim'. This task enforces that invariant in code so un-sourced statements cannot be emitted or published, supporting the no-advice/education-only discipline. It is medium risk-tier (enforcement mechanism for content provenance that feeds HIGH-tier patient-facing surfaces).",
+  "objective": "Implement provenance + citation-coverage enforcement so no derived assertion can be emitted or published without an attached source-field reference, with a citation-coverage test that fails the build on any un-sourced claim and provenance that is renderable to the user.",
+  "acceptanceCriteria": [
+    "No derived assertion can be emitted or published without an attached source-field reference; a citation-coverage test fails the build on any un-sourced claim",
+    "Provenance is renderable to the user, so each plain-language statement can be traced to its source field / NCT",
+    "Reviewed and signed off by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-ingest-005.json"
+  ],
+  "output": "A PR enforcing 'no source, no claim': citation-coverage build gate plus user-renderable provenance for every derived assertion.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

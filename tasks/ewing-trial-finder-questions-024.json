@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-questions-024",
+  "title": "\"Questions to ask your oncologist about a trial\" prompt sets (sourced, dual-reviewed)",
+  "project": "ewing-trial-finder",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Helping a family ask better questions of their own care team is squarely education-only and within the no-advice boundary - but the prompts are patient-facing, so they are HIGH risk-tier and must be sourced and dual-reviewed. This task writes 'questions to ask your oncologist about a trial' prompt sets, overlapping the question-prompt-lists effort. They are questions to bring to the care team, never answers, eligibility verdicts, rankings, or prognosis.",
+  "objective": "Write sourced, dual-reviewed 'questions to ask your oncologist about a trial' prompt sets - education-only question prompts that route families back to their care team, introducing no medical advice, eligibility verdict, ranking, or prognosis.",
+  "acceptanceCriteria": [
+    "Prompt sets are questions for the family to bring to their care team - never answers, eligibility determinations, rankings, efficacy claims, or prognosis",
+    "Each item is sourced (vetted bodies), dated, and labeled informational-not-medical-advice; provenance recorded",
+    "Dual-reviewed and signed off by the oncologist + advocate (either can block); coordinated with the question-prompt-lists effort to avoid divergence"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-education-013.json",
+    "tasks/ewing-trial-finder-safety-001.json"
+  ],
+  "output": "A sourced, dual-reviewed 'questions to ask your oncologist about a trial' prompt-set document, labeled informational-not-medical-advice.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

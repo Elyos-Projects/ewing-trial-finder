@@ -368,3 +368,65 @@ Complete, schema-valid Task JSON for the first M0 task (`ewing-trial-finder-safe
   "outputLicense": "CC-BY-4.0"
 }
 ```
+
+---
+
+## Generated task index
+
+Every backlog row above now has a schema-valid machine-readable `tasks/<id>.json` (validated
+against `packages/schema` taskSchema; the Elyos CLI executes these JSONs, not this Markdown).
+All 25 tasks (M0–M6 + Backlog) are generated: `ewing-trial-finder-safety-001` is the seed; the
+remaining 24 (`-repo-002` … `-export-025`) were decomposed from these tables and their per-task
+acceptance criteria. All carry `status: open`, `verifiedNeed: false`, and
+`requestor: "TO BE SECURED"` (no reviewers/partner secured yet). `outputLicense` is `MIT` for
+code/PR deliverables and `CC-BY-4.0` for content/datasets/docs.
+
+**Safety discipline preserved (binding):** every patient-facing task is `riskTier: high` and its
+`context`/`acceptanceCriteria` keep the no-advice framing verbatim — no eligibility determination,
+no ranking, no prognosis, no treatment advice; education-only with provenance on every assertion;
+"informational, not medical advice — discuss with your care team" labeling; and the **dual
+credentialed pediatric-oncologist + patient-advocate sign-off gate** (co-required; either can
+block) before any content ships. Provenance/eval/scope tasks touching content are `medium`+; pure
+pipeline/infra/UI-shell is `low–medium`.
+
+**No fabricated fan-out (honesty guardrail):** the milestone tables already enumerate every task by
+stable id, so each row maps 1:1 to a JSON; no representative row was expanded into invented items.
+Where scope is open-ended — the reviewed per-trial summary set (`-content-012`), translated
+language packs (`-i18n-021`), and scope expansion (`-scope-022`) — the task is kept as a single
+representative task whose acceptance criteria state that concrete items (specific trials, target
+languages, added subtypes/geographies) are confirmed through the clinician-signed scope filter and
+the dual-review-gated process **before** expansion. No trials, beneficiaries, languages, or items
+are fabricated, and no task produces medical advice, eligibility determinations, trial rankings, or
+prognosis.
+
+| ID | tasks/&lt;id&gt;.json | type | risk | deliverable | license |
+|---|---|---|---|---|---|
+| ewing-trial-finder-safety-001 | safety-001.json (seed) | design-spec | high | document | CC-BY-4.0 |
+| ewing-trial-finder-repo-002 | repo-002.json | code | low | pr | MIT |
+| ewing-trial-finder-safety-003 | safety-003.json | code | high | pr | MIT |
+| ewing-trial-finder-redteam-004 | redteam-004.json | code | high | pr | MIT |
+| ewing-trial-finder-ingest-005 | ingest-005.json | code | medium | pr | MIT |
+| ewing-trial-finder-scope-006 | scope-006.json | research | high | document | CC-BY-4.0 |
+| ewing-trial-finder-provenance-007 | provenance-007.json | code | medium | pr | MIT |
+| ewing-trial-finder-freshness-008 | freshness-008.json | code | medium | pr | MIT |
+| ewing-trial-finder-scope-009 | scope-009.json | data | high | dataset | CC-BY-4.0 |
+| ewing-trial-finder-eval-010 | eval-010.json | code | medium | pr | MIT |
+| ewing-trial-finder-summarize-011 | summarize-011.json | code | high | pr | MIT |
+| ewing-trial-finder-content-012 | content-012.json | writing | high | dataset | CC-BY-4.0 |
+| ewing-trial-finder-education-013 | education-013.json | writing | high | document | CC-BY-4.0 |
+| ewing-trial-finder-ui-014 | ui-014.json | code | high | pr | MIT |
+| ewing-trial-finder-i18n-015 | i18n-015.json | code | medium | pr | MIT |
+| ewing-trial-finder-eval-016 | eval-016.json | code | high | pr | MIT |
+| ewing-trial-finder-hardening-017 | hardening-017.json | code | high | pr | MIT |
+| ewing-trial-finder-pilot-018 | pilot-018.json | research | high | document | CC-BY-4.0 |
+| ewing-trial-finder-handoff-019 | handoff-019.json | maintenance | high | document | CC-BY-4.0 |
+| ewing-trial-finder-ops-020 | ops-020.json | maintenance | medium | document | CC-BY-4.0 |
+| ewing-trial-finder-i18n-021 | i18n-021.json | writing | high | translation | CC-BY-4.0 |
+| ewing-trial-finder-scope-022 | scope-022.json | data | high | dataset | CC-BY-4.0 |
+| ewing-trial-finder-xref-023 | xref-023.json | code | medium | pr | MIT |
+| ewing-trial-finder-questions-024 | questions-024.json | writing | high | document | CC-BY-4.0 |
+| ewing-trial-finder-export-025 | export-025.json | writing | high | document | CC-BY-4.0 |
+
+> Note: `ewing-trial-finder-i18n-021` (translated content packs) has deliverable `translation` but
+> `type: writing` — `translation` is a valid `deliverable` but not a valid `type` in the schema
+> (types are code|research|writing|data|design-spec|maintenance).

@@ -1,0 +1,31 @@
+{
+  "id": "ewing-trial-finder-export-025",
+  "title": "Exportable per-trial plain-language one-pager (CC-BY) for clinic handout",
+  "project": "ewing-trial-finder",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "A printable per-trial one-pager families can take to clinic is patient-facing and therefore HIGH risk-tier. It is derived strictly from the already-reviewed summary content (ewing-trial-finder-content-012), carries provenance and the informational-not-medical-advice label, and requires dual oncologist + advocate sign-off. It introduces no new claims, eligibility verdicts, rankings, or prognosis.",
+  "objective": "Produce an exportable, CC-BY per-trial plain-language one-pager for clinic handout, derived only from the dual-reviewed summary content, with provenance and informational labeling, and dual sign-off - adding no new claims.",
+  "acceptanceCriteria": [
+    "Derived strictly from the reviewed summary content (no new assertions); every statement retains its provenance / source-field reference",
+    "Carries the persistent 'informational, not medical advice - discuss with your care team' label and care-team + official-trial-contact routing; no eligibility verdict, ranking, efficacy claim, or prognosis",
+    "Dual oncologist + advocate sign-off recorded (version-scoped); released under CC-BY-4.0 for clinic handout"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-content-012.json"
+  ],
+  "output": "An exportable CC-BY per-trial plain-language one-pager (clinic handout) derived from the reviewed content, with provenance, informational labeling, and recorded dual sign-off.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

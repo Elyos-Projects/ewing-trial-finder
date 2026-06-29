@@ -1,0 +1,31 @@
+{
+  "id": "ewing-trial-finder-handoff-019",
+  "title": "Adoption: families/advocates use the finder to prepare a better care-team conversation (recorded, no PII)",
+  "project": "ewing-trial-finder",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "governance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "This is the deed itself: families/advocates demonstrably using the vetted finder to prepare a better-informed care-team conversation, recorded partner-mediated with no patient PII. It is HIGH risk-tier; the no-advice boundary must be upheld throughout and accuracy/currency independently verified. Gated on the secured partner (TO BE SECURED).",
+  "objective": "Demonstrate and record (partner-mediated, no patient PII) that families/advocates use the finder to prepare a better-informed care-team conversation, with the no-advice boundary upheld and accuracy/currency independently verified.",
+  "acceptanceCriteria": [
+    "Families/advocates demonstrably use the finder to prepare a better-informed care-team conversation; the outcome is recorded (partner-mediated, no patient PII)",
+    "The no-advice boundary is upheld throughout; accuracy + currency are independently verified",
+    "No eligibility determination, ranking, or prognosis is introduced at any point in adoption"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-pilot-018.json"
+  ],
+  "output": "A recorded (PII-free, partner-mediated) account of families/advocates using the finder to prepare a better care-team conversation, with accuracy/currency independently verified.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

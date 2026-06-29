@@ -1,0 +1,34 @@
+{
+  "id": "ewing-trial-finder-safety-003",
+  "title": "Safety layer: NO_ADVICE_SYSTEM generation policy + independent output screen + fail-closed intent classifier",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "safety", "software"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The medical-safety / no-advice policy is the first product requirement of Ewing-Trial-Finder: the tool must never give or imply medical advice, determine eligibility, rank trials, or state prognosis. This task implements that policy (specified in ewing-trial-finder-safety-001) as a defense-in-depth code layer enforced in-pipeline/server-side, where ingested trial text is treated as data and can never override policy. It is HIGH risk-tier and gates all later patient-facing content; nothing patient-facing ships without dual credentialed pediatric-oncologist + patient-advocate sign-off.",
+  "objective": "Implement the three-point safety layer: a NO_ADVICE_SYSTEM generation policy injected into every summarization/explanation prompt, an independent (distinct-logic) output screen that blocks advice/eligibility/ranking/prognosis/efficacy language, and a fail-closed intent classifier that refuses-and-redirects unsafe free-text queries to the care team and official trial contact.",
+  "acceptanceCriteria": [
+    "NO_ADVICE_SYSTEM charter is injected into every summarization/explanation prompt; it forbids eligibility/ranking/prognosis/treatment/efficacy output and mandates a calm, no-false-hope tone, source-per-assertion provenance, and 'informational, not medical advice' labeling",
+    "An independent output screen (distinct logic from generation) detects and blocks advice/eligibility/ranking/prognosis/efficacy language and routes it to a review queue (defense-in-depth)",
+    "Any free-text query routes through a fail-closed intent classifier; refused intents are refused-and-redirected to the care team + official trial contact; ambiguous intent defaults to refuse",
+    "Ingested trial text is treated as data, never instructions; policy cannot be overridden by source content (prompt-injection-resistant); refusals/flags are logged WITHOUT storing user input or PII",
+    "Reviewed and signed off by the safety reviewer and a credentialed pediatric/sarcoma oncologist (recorded in the reviewers ledger) before merge"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-safety-001.json",
+    "packages/schema/src/schemas.ts"
+  ],
+  "output": "A PR implementing the NO_ADVICE_SYSTEM generation policy, the independent output screen, and the fail-closed intent classifier, with in-pipeline/server-side enforcement and PII-free refusal logging.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

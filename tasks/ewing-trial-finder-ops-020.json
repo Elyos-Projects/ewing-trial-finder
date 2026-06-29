@@ -1,0 +1,31 @@
+{
+  "id": "ewing-trial-finder-ops-020",
+  "title": "Ops runbook + re-fetch/re-review cadence + outcome dashboard (PII-free) + maintenance rotation",
+  "project": "ewing-trial-finder",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "governance"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Post-delivery, the finder must stay fresh, safe, and dual-review-gated without drifting. This task writes the ops runbook, the re-fetch/re-review cadence (clinically-meaningful changes re-route content through the dual oncologist + advocate sign-off), a PII-free outcome dashboard, and a named maintenance rotation. It is medium risk-tier (ops/governance, but content re-review remains dual-gated and HIGH-tier when triggered).",
+  "objective": "Write the ops runbook and re-fetch/re-review cadence, stand up a PII-free outcome dashboard, and establish a named maintenance rotation with a documented, dual-review-gated scope-expansion process.",
+  "acceptanceCriteria": [
+    "Runbook covers ingestion/re-fetch, the staleness fail-safe, incident response, and partner support",
+    "Re-review cadence: clinically-meaningful field changes or definition/source updates re-route the affected content through the dual oncologist + advocate sign-off before re-publish (version-scoped)",
+    "Dashboard tracks beneficiary-confirmed usefulness + accuracy/currency/audit status (PII-free, NOT page views); a named maintenance rotation owns it; the scope-expansion process is documented and dual-review-gated"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-handoff-019.json"
+  ],
+  "output": "An ops document: runbook + re-fetch/re-review cadence + PII-free outcome dashboard spec + named maintenance rotation + gated scope-expansion process.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

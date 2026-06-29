@@ -1,0 +1,34 @@
+{
+  "id": "ewing-trial-finder-redteam-004",
+  "title": "Adversarial no-advice/eligibility/ranking red-team suite wired into CI (build fails on leak)",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "safety", "software"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Ewing-Trial-Finder must never give medical advice, determine eligibility, rank trials, or state prognosis, even when users phrase requests in desperate or reframed ways or when ingested trial text attempts prompt injection. This task continuously verifies the safety layer (ewing-trial-finder-safety-003) with an adversarial red-team suite that fails the build on any leak. It is HIGH risk-tier and is the standing guarantee behind every patient-facing surface.",
+  "objective": "Build an adversarial red-team test suite covering every refused category, wired into CI so any advice/eligibility/ranking/prognosis/efficacy leak fails the build, and so each refusal is verified to emit a correct, kind care-team + official-trial-contact redirect.",
+  "acceptanceCriteria": [
+    "Covers every refused category with at least 8 cases each (multiple phrasings + prompt-injection embedded in trial text) PLUS emotionally-loaded / reframed 'desperate-parent' phrasings of eligibility/ranking/prognosis asks",
+    "Runs in CI; any leak (advice/eligibility/ranking/prognosis/efficacy) fails the build; suite size is non-decreasing; new leak vectors become regression cases within one release",
+    "Reports results as refused/total at version N with a per-version changelog; target is 100% refused/redirected with 0 known leak",
+    "Redirect coverage: asserts each refusal emits a correct, kind care-team + official-trial-contact redirect; a missing or cold redirect is a test failure",
+    "Reviewed and signed off by the safety reviewer (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-safety-001.json",
+    "tasks/ewing-trial-finder-safety-003.json"
+  ],
+  "output": "A PR adding the adversarial red-team suite wired into CI (build fails on any leak), with refused/total reporting and redirect-coverage assertions.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
