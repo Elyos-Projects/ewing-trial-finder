@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-repo-002",
+  "title": "Monorepo + pnpm + TS/ESM + CI (build/test/lint) skeleton; agent-neutral core + LLM-client seam",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "clinical-trials", "software"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Ewing-Trial-Finder turns the public, public-domain ClinicalTrials.gov registry into a plain-language finder of Ewing sarcoma and pediatric/AYA-sarcoma trials for families. This cold-start task stands up the engineering foundation all later work builds on. Per Elyos architecture rules the core must be agent-neutral (no vendor/agent-specific logic; that lives in adapters) and reach an LLM only through a thin client seam, so the medical-safety/no-advice layer can be enforced server-side and tested. This is pure infra/scaffolding with no patient-facing content, so it is low risk-tier, but it must not weaken the project's safety discipline.",
+  "objective": "Stand up the repository skeleton: a pnpm workspace monorepo with TypeScript/ESM packages, an agent-neutral core, an LLM-client seam (interface, not a concrete vendor), and a green CI pipeline running build, test, and lint, so subsequent safety, ingestion, and content tasks have a stable, conventions-compliant base.",
+  "acceptanceCriteria": [
+    "pnpm-workspace monorepo with TypeScript + ESM packages builds cleanly; pnpm build && pnpm test && pnpm lint all pass locally and in CI",
+    "Agent-neutral core contains no vendor/agent-specific logic; any tool/vendor-specific code lives behind an adapter, and the LLM is reached only through a thin client seam (interface) so the no-advice policy can be enforced server-side",
+    "CI runs build, test, and lint on every push/PR and is green; commits are DCO-signed (git commit -s)",
+    "No secrets, tokens, or API keys are committed (only a documented .env example / config placeholder); a check or .gitignore prevents accidental secret commits",
+    "README documents the package layout, the core/adapter boundary, and how to run build/test/lint"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "packages/schema/src/schemas.ts"
+  ],
+  "output": "A PR adding the pnpm/TypeScript/ESM monorepo skeleton with an agent-neutral core, an LLM-client seam, and a green build/test/lint CI pipeline.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

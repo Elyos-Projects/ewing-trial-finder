@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-i18n-021",
+  "title": "Per-language translated content packs (each HIGH-tier, per-language review)",
+  "project": "ewing-trial-finder",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "i18n"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Translated patient content is itself HIGH risk-tier: a mistranslation of a trial summary or safety label could mislead a family. This backlog task produces per-language translated content packs, each gated by its own per-language dual oncologist + advocate review, coordinating with the ewing-info-translations effort. This is a representative task: the specific target languages are not yet enumerated and expand only on reviewer/partner confirmation (do not fabricate language packs). No eligibility/ranking/prognosis/advice is introduced by translation.",
+  "objective": "Produce per-language translated content packs for the reviewed patient-facing content, each routed through a per-language HIGH-tier dual review, preserving the no-advice boundary, provenance, and informational labeling in every locale. Target languages are confirmed with the secured partner before expansion.",
+  "acceptanceCriteria": [
+    "Each translated content pack is treated as HIGH-tier and is dual-reviewed per language (oncologist + advocate, language-competent; either can block) before it ships",
+    "Translation introduces no medical advice, eligibility determination, ranking, or prognosis; provenance and the informational-not-medical-advice label carry through in every locale",
+    "Coordinated with the ewing-info-translations effort to avoid divergence; per-language sign-off recorded in the reviewers ledger",
+    "Target-language set is confirmed with the secured advocacy partner before packs are produced (no speculative language packs)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-i18n-015.json",
+    "tasks/ewing-trial-finder-content-012.json"
+  ],
+  "output": "Per-language translated content packs of the reviewed patient-facing content, each per-language dual-reviewed and labeled informational.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

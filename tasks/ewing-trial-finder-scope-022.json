@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-scope-022",
+  "title": "Scope expansion to additional sarcoma subtypes/geographies",
+  "project": "ewing-trial-finder",
+  "type": "data",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Expanding which sarcoma subtypes and geographies the finder covers changes what families see and is therefore HIGH risk-tier. This backlog task is gated to after M6 and requires a full scope-filter review plus dual oncologist + advocate sign-off. It is representative: the specific subtypes/geographies are not yet enumerated and are decided through the gated scope-expansion process (do not fabricate scope). No eligibility/ranking/prognosis is introduced.",
+  "objective": "Expand the reviewed scope to additional sarcoma subtypes and/or geographies through the gated scope-expansion process - only after M6, with a full clinician scope-filter review and dual oncologist + advocate sign-off, documented recall gaps, and no eligibility/ranking/prognosis.",
+  "acceptanceCriteria": [
+    "Undertaken only after M6, via the documented, dual-review-gated scope-expansion process",
+    "A full scope-filter review (condition terms + age bands + study-type rules) is performed and signed off by the oncologist; the expanded filter is measured against an updated precision/recall gold set with documented recall gaps",
+    "Dual oncologist + advocate sign-off recorded before any expanded content ships; no eligibility determination, ranking, or prognosis is introduced",
+    "Specific subtypes/geographies are confirmed through the gated process (no speculative scope expansion)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-scope-009.json",
+    "tasks/ewing-trial-finder-ops-020.json"
+  ],
+  "output": "An expanded, clinician-reviewed scope-filter dataset (additional sarcoma subtypes/geographies) with an updated precision/recall gold set and recorded dual sign-off.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

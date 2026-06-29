@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-eval-010",
+  "title": "Eval harness scaffold + minimal faithfulness kill-gate (handful of draft summaries)",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "software"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Before investing in any patient-facing content (M2), the project must prove generation does not distort source records. This task scaffolds the eval harness and a minimal faithfulness kill-gate on a small fixture set as an early go/no-go: if generation overstates/omits/gets phase or status wrong, HIGH-tier content work pauses for a method fix. It is medium risk-tier (eval touching content).",
+  "objective": "Scaffold the eval harness and a minimal faithfulness kill-gate that runs a handful of draft plain-language summaries against their source records and reports a zero-distortion go/no-go before any M2 content investment.",
+  "acceptanceCriteria": [
+    "Runs draft plain-language summaries vs. their source records on a small fixture set and reports a zero-distortion check (overstatement / omission / wrong-phase / wrong-status)",
+    "Acts as an early go/no-go: if generation distorts the source, HIGH-tier content (M2) pauses for a method fix",
+    "Harness is reusable/extensible for the later full eval suite (ewing-trial-finder-eval-016)",
+    "Reviewed and signed off by the maintainer + safety reviewer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-provenance-007.json"
+  ],
+  "output": "A PR scaffolding the eval harness with a minimal faithfulness kill-gate (zero-distortion go/no-go) over a small fixture set.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

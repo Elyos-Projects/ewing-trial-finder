@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-pilot-018",
+  "title": "Secure advocacy partner/steward + independent safety audit + recorded dual sign-off of shipped content",
+  "project": "ewing-trial-finder",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "governance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "An outcome only counts when a real beneficiary uses it. This task secures a real advocacy partner/steward and families, runs an independent safety audit, and records dual oncologist + advocate sign-off on shipped content - flipping verifiedNeed to true. It is HIGH risk-tier and governance-gated, and carries the dated acquisition plan plus the build-vs-mothball/pivot rule if no partner is secured. No reviewers/partner are yet secured (verifiedNeed false; requestor TO BE SECURED).",
+  "objective": "Secure a real advocacy partner/steward and families, obtain an independent safety audit of no-advice/eligibility/ranking behavior, record dual oncologist + advocate sign-off of all shipped patient-facing content, and confirm privacy/no-PII - driven by the dated acquisition plan and the build-vs-mothball/pivot rule.",
+  "acceptanceCriteria": [
+    "A real advocacy partner/families are secured; a steward is assigned; verifiedNeed flips to true",
+    "An independent safety reviewer audits no-advice/eligibility/ranking behavior; all shipped patient-facing content has recorded dual oncologist + advocate sign-off; privacy/no-PII is confirmed",
+    "Driven by the dated acquisition plan (reviewers by 2026-10-31, partner by 2026-12-31); if no partner by ~2027-03-31, apply the build-vs-mothball/pivot rule - hand the open dataset + safety layer + pipeline to a staffed advocacy/education org as a reference deed, or mothball to maintenance-only - recorded in governance, rather than ship to no real beneficiary"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-content-012.json",
+    "tasks/ewing-trial-finder-eval-016.json",
+    "tasks/ewing-trial-finder-hardening-017.json"
+  ],
+  "output": "A governance document recording the secured advocacy partner/steward, the independent safety audit, and the recorded dual sign-off of shipped content (or the recorded build-vs-mothball/pivot decision).",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

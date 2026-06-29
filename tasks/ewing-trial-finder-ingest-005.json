@@ -1,0 +1,32 @@
+{
+  "id": "ewing-trial-finder-ingest-005",
+  "title": "ClinicalTrials.gov API v2 ingestion to normalized, provenance-tagged, snapshotted records (Ewing/sarcoma set)",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "clinical-trials", "data", "software"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The finder is built only on open-access, public-registry data: ClinicalTrials.gov public API v2 is in scope; controlled-access sources (dbGaP, EGA, individual-level biobanks) and ANY identifiable patient data are OUT OF SCOPE. This task builds the ingestion pipeline that turns the public registry into normalized, provenance-tagged, snapshotted records for the Ewing/sarcoma set, so every later plain-language assertion can be traced to a source field. It is medium risk-tier (pipeline touching content that feeds patient-facing surfaces).",
+  "objective": "Implement ClinicalTrials.gov API v2 ingestion that normalizes each study to a typed record, attaches a provenance block plus a snapshot of source fields, and enforces a CI source-allowlist so no out-of-scope/controlled-access or patient-level data can be introduced.",
+  "acceptanceCriteria": [
+    "Fetches ClinicalTrials.gov API v2 and normalizes each study to a typed record (NCT ID, conditions, phase, status, eligibility text + sex/age/std-age, interventions, sponsor, locations + site status, contacts, lastUpdatePostDate)",
+    "Stores a Provenance block (source, NCT ID, record version, retrieval timestamp) plus a snapshot of source fields; each later-derived value records its source-field path",
+    "A CI source-allowlist check fails the build if any controlled-access / out-of-scope source is introduced; no patient-level or identifiable data is ingested",
+    "Reviewed and signed off by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "https://clinicaltrials.gov/data-api/api"
+  ],
+  "output": "A PR adding the ClinicalTrials.gov API v2 ingestion pipeline producing normalized, provenance-tagged, snapshotted records with a CI source-allowlist check.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

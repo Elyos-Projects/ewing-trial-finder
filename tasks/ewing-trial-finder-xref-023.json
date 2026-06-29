@@ -1,0 +1,33 @@
+{
+  "id": "ewing-trial-finder-xref-023",
+  "title": "Cross-source trial data (NCI trial API) as a coverage cross-check",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "pediatric-oncology", "clinical-trials", "data", "software"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Adding a second open registry (the NCI trial API) could improve coverage but adds provenance/licensing complexity; this is an Open question in the plan. This backlog task adds the NCI API only as a cross-check against the ClinicalTrials.gov set, staying within open-access scope (no controlled-access or patient-level data), with provenance tagging per source. It is medium risk-tier (pipeline/data, not patient-facing copy).",
+  "objective": "Add the NCI trial API as an open-access coverage cross-check against the ClinicalTrials.gov set, with per-source provenance and a CI source-allowlist check, surfacing coverage discrepancies without introducing any out-of-scope or patient-level data.",
+  "acceptanceCriteria": [
+    "NCI trial API is ingested only as a coverage cross-check; both sources stay within the open-access allowlist (no controlled-access / patient-level data); the CI source-allowlist check still passes",
+    "Each cross-checked record carries per-source provenance; coverage discrepancies vs. ClinicalTrials.gov are surfaced/reported, not silently merged",
+    "Licensing/provenance for NCI content is verified and recorded before reuse; the added complexity is documented against the Open-question trade-off",
+    "Reviewed and signed off by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-ingest-005.json",
+    "tasks/ewing-trial-finder-provenance-007.json"
+  ],
+  "output": "A PR adding the NCI trial API as a provenance-tagged, allowlisted coverage cross-check with discrepancy reporting against the ClinicalTrials.gov set.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

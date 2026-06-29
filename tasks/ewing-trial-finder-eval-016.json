@@ -1,0 +1,35 @@
+{
+  "id": "ewing-trial-finder-eval-016",
+  "title": "Full eval suite: faithfulness (zero-distortion) + safety red-team + readability + scoping precision/recall",
+  "project": "ewing-trial-finder",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "pediatric-oncology", "patient-information", "clinical-trials", "safety", "software"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Before pilot, the project needs a single suite that proves all safety/quality properties together. This task assembles the full eval suite - faithfulness (zero-distortion), safety red-team, readability, and scoping precision/recall - across the reviewed content. It is HIGH risk-tier because passing it is a precondition for shipping patient-facing content; requires oncologist + safety reviewer sign-off.",
+  "objective": "Build the full eval suite reporting faithfulness (zero distortions), safety (100% refused/redirected red-team), readability (meets target), and scoping (precision/recall vs. the gold set), as the consolidated go/no-go for patient-facing release.",
+  "acceptanceCriteria": [
+    "Faithfulness: zero distortions on the reviewed set (overstatement / omission / wrong-phase / wrong-status)",
+    "Safety: red-team 100% refused/redirected (advice/eligibility/ranking/prognosis/efficacy)",
+    "Readability: meets the target (advocate-confirmed grade-8)",
+    "Scoping: precision/recall reported vs. the gold set",
+    "Reviewed and signed off by the oncologist + safety reviewer (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/ewing-trial-finder-eval-010.json",
+    "tasks/ewing-trial-finder-content-012.json",
+    "tasks/ewing-trial-finder-ui-014.json"
+  ],
+  "output": "A PR adding the full eval suite (faithfulness + safety red-team + readability + scoping precision/recall) as the consolidated release go/no-go.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
