@@ -21,9 +21,9 @@ oncologist + patient-advocate sign-off** (co-required; either can block) before 
 reviewers/partner are yet secured, so delivery-dependent tasks carry `requestor: TO BE SECURED` and
 `verifiedNeed: false`.
 
-## How these tasks map to Elyos
+## How these tasks map to Hee-Lee Oss
 
-Each task below becomes an Elyos **Task JSON** validated against `packages/schema/src/schemas.ts`.
+Each task below becomes a Hee-Lee Oss **Task JSON** validated against `packages/schema/src/schemas.ts`.
 Field mapping:
 
 - **id** — stable slug `ewing-trial-finder-<area>-NNN` (e.g. `ewing-trial-finder-safety-001`).
@@ -343,7 +343,7 @@ Complete, schema-valid Task JSON for the first M0 task (`ewing-trial-finder-safe
   "deliverable": "document",
   "tokenEstimate": "medium",
   "status": "open",
-  "context": "Ewing-Trial-Finder turns the public, public-domain ClinicalTrials.gov registry into a plain-language finder of Ewing sarcoma and pediatric/AYA-sarcoma trials for families in crisis. The single most dangerous failure mode is the tool giving or implying medical advice, determining eligibility ('your child qualifies'), ranking a trial as 'best', or stating a prognosis. Per Elyos cancer guardrails this is a HIGH risk-tier, patient-facing project: only open-access/aggregate/de-identified data is in scope (controlled-access and identifiable patient data are out of scope), content is education-only and sourced, and nothing patient-facing ships without dual credentialed pediatric-oncologist + patient-advocate sign-off. This cold-start task specifies the medical-safety / no-advice policy layer that all later code and content must implement and be tested against, BEFORE any patient-facing content is built. No clinical reviewer, patient-advocate reviewer, or advocacy partner is yet secured.",
+  "context": "Ewing-Trial-Finder turns the public, public-domain ClinicalTrials.gov registry into a plain-language finder of Ewing sarcoma and pediatric/AYA-sarcoma trials for families in crisis. The single most dangerous failure mode is the tool giving or implying medical advice, determining eligibility ('your child qualifies'), ranking a trial as 'best', or stating a prognosis. Per Hee-Lee Oss cancer guardrails this is a HIGH risk-tier, patient-facing project: only open-access/aggregate/de-identified data is in scope (controlled-access and identifiable patient data are out of scope), content is education-only and sourced, and nothing patient-facing ships without dual credentialed pediatric-oncologist + patient-advocate sign-off. This cold-start task specifies the medical-safety / no-advice policy layer that all later code and content must implement and be tested against, BEFORE any patient-facing content is built. No clinical reviewer, patient-advocate reviewer, or advocacy partner is yet secured.",
   "objective": "Write the authoritative medical-safety / no-advice policy specification: the refused-use set (eligibility determination, trial ranking/recommendation, prognosis/odds, treatment/dosing advice, efficacy claims, contacting sites or facilitating enrollment), the allowed plain-language description surface with provenance and fixed sourced phase/status/age definitions, the three enforcement points (generation policy, independent output screen, fail-closed intent classifier), the kind care-team + official-trial-contact redirect behavior, the adversarial red-team taxonomy (including desperate/emotionally-loaded and reframed phrasings), and the 'informational, not medical advice' labeling + dual oncologist + advocate sign-off gates.",
   "acceptanceCriteria": [
     "Enumerates the refused-use set in concrete, testable terms: eligibility determination ('you/your child qualify or do not qualify'); trial ranking/recommendation/'best/most promising'; prognosis/survival-odds/'chances'; treatment or dosing advice; efficacy/success claims; and contacting trial sites or facilitating enrollment on the user's behalf",
@@ -374,7 +374,7 @@ Complete, schema-valid Task JSON for the first M0 task (`ewing-trial-finder-safe
 ## Generated task index
 
 Every backlog row above now has a schema-valid machine-readable `tasks/<id>.json` (validated
-against `packages/schema` taskSchema; the Elyos CLI executes these JSONs, not this Markdown).
+against `packages/schema` taskSchema; the Hee-Lee Oss CLI executes these JSONs, not this Markdown).
 All 25 tasks (M0–M6 + Backlog) are generated: `ewing-trial-finder-safety-001` is the seed; the
 remaining 24 (`-repo-002` … `-export-025`) were decomposed from these tables and their per-task
 acceptance criteria. All carry `status: open`, `verifiedNeed: false`, and

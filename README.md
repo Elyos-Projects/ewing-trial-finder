@@ -6,7 +6,7 @@ Ewing sarcoma is a rare, aggressive bone-and-soft-tissue cancer that most often 
 
 **Definition of shipped:** vetted, clinician-reviewed, provenance-backed trial information from the finder to have a better- informed conversation with their care team — with accuracy, currency, the no-advice boundary, and the dual review gate **all independently verified**, and **zero** medical-advice or 
 
-This is an **Elyos** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/elyos
+This is an **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/hee-lee-oss
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
@@ -15,8 +15,8 @@ This is an **Elyos** good-deed project. Contributors pull a task, do it with the
 
 ## Contribute
 ```bash
-elyos browse
-elyos next --repo Elyos-Projects/ewing-trial-finder --no-fork
+hee-lee-oss browse
+hee-lee-oss next --repo Hee-Lee-Oss-Projects/ewing-trial-finder --no-fork
 ```
 
 ## Licensing & review

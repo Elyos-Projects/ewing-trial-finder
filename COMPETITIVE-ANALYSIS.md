@@ -122,7 +122,7 @@ acceptable, but note the tradeoff. (c) No mention of how the finder handles a pa
 No existing tool occupies the specific niche (Ewing/pediatric-sarcoma-specific, plain-language, open,
 non-commercial, safety-first, *explicitly non-matching*). The adjacent field splits into **authoritative
 registries** (comprehensive, clinician-grade, hard to read) and **commercial matching services**
-(readable, but for-profit, recruitment-funded, and they *do* the eligibility/recommendation the Elyos
+(readable, but for-profit, recruitment-funded, and they *do* the eligibility/recommendation the Hee-Lee Oss
 plan refuses to do).
 
 **ClinicalTrials.gov (NLM/NIH).** The source of truth; ~public-domain registry with a rebuilt v2 API
@@ -151,7 +151,7 @@ matches; now also surfaces FDA-approved treatments and sells an oncologist-facin
 [FierceBiotech](https://www.fiercebiotech.com/cro/leal-health-launches-new-analytics-platform-enhance-patient-recruitment)).
 *Strengths:* consumer-friendly, free to patients, large scale, biomarker-aware. *Weaknesses:* for-profit,
 revenue from pharma/recruitment analytics (incentive misalignment), it explicitly *does* eligibility
-matching and ranking — the exact things the Elyos plan refuses — collects patient PII, general-oncology
+matching and ranking — the exact things the Hee-Lee Oss plan refuses — collects patient PII, general-oncology
 (not pediatric-sarcoma depth), opaque algorithm (no per-assertion provenance).
 
 **Massive Bio.** AI matching (Synergy-AI; "neuro-symbolic multi-agent" platform) over 19,000+ active
@@ -195,7 +195,7 @@ ClinicalTrials.gov, different/younger data model, no plain-language layer — a 
 opportunity, not a competitor.
 
 **Net:** the comprehensive tools are unreadable; the readable tools are commercial matchers that do
-exactly what Elyos refuses (and monetize patient data / recruitment). Nobody combines
+exactly what Hee-Lee Oss refuses (and monetize patient data / recruitment). Nobody combines
 **Ewing/pediatric-sarcoma curation + plain language + open/non-commercial + provenance + an engineered
 no-advice/no-eligibility boundary.**
 

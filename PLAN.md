@@ -227,7 +227,7 @@ as an advice leak.
 
 ## Solution approach & architecture
 
-**Form factor & stack.** TypeScript, ESM, pnpm workspaces (per Elyos conventions). The deliverable is
+**Form factor & stack.** TypeScript, ESM, pnpm workspaces (per Hee-Lee Oss conventions). The deliverable is
 an **open dataset of clinician-reviewed, provenance-backed plain-language trial summaries (CC-BY-4.0)**
 consumed by an **open-source, accessible, static-friendly finder web app (MIT)**. A pipeline (Node/TS)
 fetches ClinicalTrials.gov, normalizes, and emits structured JSON; reviewed content is published as
@@ -369,7 +369,7 @@ no accounts that store health data, no symptom/diagnosis intake retained, no tra
 for what. Searches/filters run **client-side** over the published open dataset wherever possible; if
 any analytics exist they are privacy-preserving, aggregate, and disclosed. **No identifiable patient
 data and no controlled-access data are ingested, stored, or linked, ever.** No secrets, tokens, or
-PII in logs, receipts, or committed files (Elyos rule).
+PII in logs, receipts, or committed files (Hee-Lee Oss rule).
 
 **Attribution.** Trial content cites ClinicalTrials.gov (with NCT IDs and a data-accuracy
 disclaimer); educational content cites its vetted body; redistribution preserves attribution per
@@ -413,7 +413,7 @@ snippet, refusal/redirect copy — is **HIGH** and gated.
 Sign-off is **version-scoped** (attaches to a specific content version + source/citation set; later
 edits require re-sign-off) and feeds the freshness model. **Either reviewer holds a veto on whether
 patient-facing content is safe to ship**; a maintainer cannot override a clinician or advocate "do not
-ship." Disagreements are logged and escalated to Elyos governance / a second reviewer.
+ship." Disagreements are logged and escalated to Hee-Lee Oss governance / a second reviewer.
 
 **Definition of Shipped (project):** a real family or advocacy partner uses vetted, dual-reviewed,
 provenance-backed trial information to have a better-informed care-team conversation; accuracy,
@@ -485,7 +485,7 @@ gates M2–M6.
 ## Work breakdown
 
 The itemized, schema-mapped backlog lives in **`TASKS.md`**: ~18 tasks across milestones M0–M6 plus a
-future backlog, each mapped to the Elyos Task JSON schema, with per-task acceptance criteria for the
+future backlog, each mapped to the Hee-Lee Oss Task JSON schema, with per-task acceptance criteria for the
 most important items, milestone Definitions of Done, and a complete, schema-valid example Task JSON
 for the first M0 task (the medical-safety policy spec). The first build item is the **medical-safety /
 no-advice policy specification**, reflecting its status as a hard product requirement; the **clinician-
@@ -514,7 +514,7 @@ provenance, an early safety/faithfulness check, and the dual oncologist + advoca
 - **Partner / requestor: TO BE SECURED** — a sarcoma/childhood-cancer advocacy organization or
   pediatric-oncology center.
 - **Community / board:** scope-expansion and edge-cases (e.g., adding sarcoma subtypes, non-US
-  geographies, any reproduction of copyrighted educational content) go through Elyos governance.
+  geographies, any reproduction of copyrighted educational content) go through Hee-Lee Oss governance.
 - **Independence / COI:** a reviewer recuses from any trial they personally sponsor or have a
   financial interest in; clinician sign-off attests no efficacy/ranking claim was introduced.
 - **Dated reviewer/partner-acquisition plan & decision rule.** Outreach is time-boxed, not open-ended:
@@ -540,11 +540,11 @@ provenance, an early safety/faithfulness check, and the dual oncologist + advoca
 - **Datasets / sources:** ClinicalTrials.gov registry records (in scope, public domain); NCI/PDQ
   (public domain, reusable with attribution); COG/ESMO/CCLG (link-first, license-verified). **No**
   dbGaP/EGA/biobank/individual-level data (out of scope).
-- **Upstream/reference:** sibling Elyos health/civic plans for house style and the safety-layer pattern
+- **Upstream/reference:** sibling Hee-Lee Oss health/civic plans for house style and the safety-layer pattern
   (`planning/projects/public-official-guide`, `planning/projects/vital-info-translations`).
-- **Elyos pieces:** `packages/schema` (Task JSON), `CLAUDE.md` work rules + refusal guardrails,
+- **Hee-Lee Oss pieces:** `packages/schema` (Task JSON), `CLAUDE.md` work rules + refusal guardrails,
   `docs/good-deed-definition.md` (risk tiers), `planning/ROADMAP.md` (Track 8 cancer guardrails),
-  Elyos governance for license/scope/edge-case decisions.
+  Hee-Lee Oss governance for license/scope/edge-case decisions.
 - **Human/decision dependencies (critical path):** the **secured dual reviewers** (oncologist +
   advocate — block all M2+ patient-facing content) and a **secured advocacy partner/steward** (blocks
   M5); the **clinician-reviewed scope filter** (gates correct trial selection).
@@ -595,7 +595,7 @@ privacy review. Provenance + no-source-no-claim. Staleness fail-safe. Prompt-inj
 summarizer treats source trial text as data, never instructions; the no-advice policy is enforced
 server-side/in-pipeline and cannot be overridden by source content; the red-team suite includes
 injection attempts embedded in trial text. **No secrets, tokens, or PII in logs, receipts, or
-committed files** (Elyos rule); audit logs record published versions + sign-offs, not user data.
+committed files** (Hee-Lee Oss rule); audit logs record published versions + sign-offs, not user data.
 Dependency + secret scanning in CI.
 
 **Abuse/misuse prevention.** The refused set (eligibility determination, ranking/recommendation,
@@ -654,10 +654,10 @@ expanded as new advice/eligibility-leak vectors are found.
 
 - Proposal: `governance/proposals/ewing-trial-finder.md` (TO BE WRITTEN)
 - Portfolio + Track 8 cancer guardrails: `planning/ROADMAP.md`
-- Elyos work rules & refusal guardrails: `CLAUDE.md`
+- Hee-Lee Oss work rules & refusal guardrails: `CLAUDE.md`
 - Good-deed definition & risk tiers: `docs/good-deed-definition.md`
 - Task JSON schema: `packages/schema/src/schemas.ts`
-- Sibling Elyos plans for house style + safety-layer pattern:
+- Sibling Hee-Lee Oss plans for house style + safety-layer pattern:
   `planning/projects/public-official-guide/{PLAN,TASKS}.md`,
   `planning/projects/vital-info-translations/{PLAN,TASKS}.md`
 - Primary data: ClinicalTrials.gov API v2 — `https://clinicaltrials.gov/data-api/api` (public domain;
@@ -729,7 +729,7 @@ above** (not left as suggestions). Each names what changed and where.
 
 ## Review sign-off
 
-A completeness + correctness pass was performed against the PLAN_SPEC 17-section structure, the Elyos
+A completeness + correctness pass was performed against the PLAN_SPEC 17-section structure, the Hee-Lee Oss
 CLAUDE.md rules, the good-deed definition + risk tiers, and the Track 8 cancer guardrails. Findings
 and fixes:
 
